@@ -90,7 +90,7 @@ services:
       ARTEX_INTENT_BUDGET_TURNS: ${ARTEX_INTENT_BUDGET_TURNS:-}
       # Agent execution runs in disposable per-task worker containers. The
       # sandbox images are published beside the panel image.
-      ARTEX_SANDBOX: ${ARTEX_SANDBOX:-required}
+      ARTEX_SANDBOX: ${ARTEX_SANDBOX:-off}
       ARTEX_RUNNER_URL: ${ARTEX_RUNNER_URL:-http://artex-runner:8789}
       ARTEX_RUNNER_TOKEN: ${ARTEX_RUNNER_TOKEN:?Please set ARTEX_RUNNER_TOKEN in .env}
     ports:
